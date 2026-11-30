@@ -223,3 +223,7 @@ _refs
 .vscode
 data/
 .pptx
+
+
+# checkpoints
+checkpoints_*.zip
