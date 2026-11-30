@@ -7,7 +7,6 @@ import numpy as np
 import numpy.random as random
 import torch
 from tqdm.auto import tqdm
-from audiomentations import Compose,PitchShift,TimeStretch,AddGaussianSNR
 
 class urban8k(Dataset):
     def __init__(self,root_path='data/urbansound8k',
