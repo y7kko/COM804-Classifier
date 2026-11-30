@@ -3,7 +3,6 @@ name = "mlp-trab2"
 version = "0.1.0"
 requires-python = ">=3.14"
 dependencies = [
-    "audiomentations",
     "h5py>=3.16.0",
     "ipykernel>=7.4.0",
     "librosa>=0.11.0",
@@ -16,7 +15,6 @@ dependencies = [
     "seaborn>=0.13.2",
     "soundata>=1.0.1",
     "torch>=2.14.1",
-    "torch-audiomentations>=0.12.0",
     "torchaudio>=2.11.0",
     "torchcodec>=0.17.0",
     "torchvision>=0.29.1",
@@ -35,7 +33,6 @@ package = true
 
 [tool.uv.sources]
 soundata = { git = "https://github.com/soundata/soundata.git" }
-audiomentations = { git = "https://github.com/iver56/audiomentations.git" }
 
 [tool.uv.workspace]
 members = [
