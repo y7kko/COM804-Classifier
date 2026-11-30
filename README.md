@@ -1,6 +1,6 @@
 # Trabalho de Machine Learning
 ## Visão geral
-Este repositório implementa abordagem com CNN e Random Forest para classificação de eventos sonoros, no qual utilizou-se o conjunto de dados [urbansound8k](https://urbansounddataset.weebly.com/urbansound8k.html) [1].
+Projeto final para a disciplina **COM804 - Aprendizado de Máquina**, ofertada pelo **Programa de Pós-Graduação em Ciência da Computação - UFSM**. O repositório implementa abordagem com CNN e Random Forest para classificação de eventos sonoros, no qual utilizou-se o conjunto de dados [urbansound8k](https://urbansounddataset.weebly.com/urbansound8k.html) [1]. O modelo utilizado reproduz arquitetura CNN10, proposta por Kong *et.al* [3], em que a melhor variante do modelo obteve acurácia média de 70.98% (10-fold-acc).
 
 ## Descrição do repositório
 - `ykk/`: implementa módulo auxiliar para acesso ao dataset, feature extraction e demais códigos de processamento de sinais.
@@ -11,6 +11,7 @@ Este repositório implementa abordagem com CNN e Random Forest para classificaç
 - `results/`: apresenta resultados finais de treino (arquivos `.h5`), backups do optuna (`.db` e `sampler.pkl`).
 - `scripts/`: implementa *scripts* de análise exploratória, teste e plots finais(sufixo `_results`)
 - `figs/` e `plots/`: Figuras e plots.
+
 
 ## Referências e leitura auxiliar
 
