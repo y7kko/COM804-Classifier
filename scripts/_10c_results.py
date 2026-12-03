@@ -110,4 +110,28 @@ plt.savefig('plots/multiclass_acc_boxplot.pdf',transparent=True)
 #%%
 opt_acc.mean()*100
 #%%
+#%%
+rf_acc = np.load('results/gridsearch_acc.npy')
+estimators = [100, 200, 300]
+depth = [None, 10, 20]
+spl_split = [2, 5]
+
+for i, n_estimators in enumerate(estimators):
+        for j, max_depth in enumerate(depth):
+            for k, min_samples in enumerate(spl_split):
+                acc = rf_acc[i,j,k]
+
+#%%
+depth_labels = ['None', '10', '20']
+fig, axes = plt.subplots(1, 3, figsize=(15, 4), sharey=True)
+for i, n_estimators in enumerate(estimators):
+    for k, min_samples in enumerate(spl_split):
+        axes[i].plot(depth_labels, rf_acc[i, :, k], marker='o', label=f'min_samples_split={min_samples}')
+    axes[i].set_title(f'n_estimators={n_estimators}')
+    axes[i].set_xlabel('max_depth')
+    axes[i].set_ylabel('Accuracy')
+    axes[i].legend()
+    axes[i].grid(True)
+plt.tight_layout()
+plt.savefig('plots/RF_Opt.pdf',transparent=True)
 
